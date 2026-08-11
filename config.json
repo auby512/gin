@@ -1,0 +1,9 @@
+{
+  "host": "192.168.100.79",
+  "port": 5432,
+  "user": "admin",
+  "password": "123456",
+  "dbname": "test1",
+  "sslmode": "disable",
+  "timezone": "Asia/Taipei"
+}
